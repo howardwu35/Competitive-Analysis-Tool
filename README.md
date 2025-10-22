@@ -64,15 +64,8 @@ All proprietary data, internal configurations, and business logic have been remo
 
 ---
 
-## 🧩 Example (Abstracted Demo)
-
-*(Due to confidentiality, data and visuals are placeholders only.)*  
-![Sample dashboard mockup placeholder](https://via.placeholder.com/900x400?text=Competitive+Analysis+Dashboard+Demo)
-
----
-
 ## 📬 Author
 
 **Howard Wu**  
-*Cybersecurity Intern @ Commvault*  
+*Field CTO Intern @ Commvault*  
 🔗 [LinkedIn](#) • [Email](#)
